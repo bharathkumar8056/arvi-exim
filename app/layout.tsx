@@ -10,7 +10,12 @@ export const metadata: Metadata = {
   title: 'ARVI EXIM - Premium Millets Supplier',
   description: 'High-quality semi-polished millets supplier based in Chennai, India. Premium agricultural products for wholesale and retail.',
   keywords: 'millets, semi-polished, agriculture, exim, supplier, Chennai',
-  generator: 'v0.app',
+  generator: 'BKB Incorporation',
+  icons: {
+    icon: '/images/arvi-logo.png',
+    shortcut: '/images/arvi-logo.png',
+    apple: '/images/arvi-logo.png',
+  },
   openGraph: {
     title: 'ARVI EXIM - Premium Millets Supplier',
     description: 'High-quality semi-polished millets supplier',
