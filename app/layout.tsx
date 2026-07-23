@@ -12,9 +12,9 @@ export const metadata: Metadata = {
   keywords: 'millets, semi-polished, agriculture, exim, supplier, Chennai',
   generator: 'BKB Incorporation',
   icons: {
-    icon: '/images/arvi-logo.png',
-    shortcut: '/images/arvi-logo.png',
-    apple: '/images/arvi-logo.png',
+    icon: '/images/arvi-logo1.png',
+    shortcut: '/images/arvi-logo1.png',
+    apple: '/images/arvi-logo1.png',
   },
   openGraph: {
     title: 'ARVI EXIM - Premium Millets Supplier',

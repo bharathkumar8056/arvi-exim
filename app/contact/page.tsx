@@ -355,7 +355,7 @@ export default function Contact() {
             <div>
               <div className="relative w-20 h-20 mb-4">
                 <Image
-                  src="/images/arvi-logo.png"
+                  src="/images/arvi-logo1.png"
                   alt="ARVI EXIM Logo"
                   fill
                   className="object-contain"

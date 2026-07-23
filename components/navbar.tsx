@@ -26,7 +26,7 @@ export function Navbar() {
           <Link href="/" className="flex items-center space-x-3 hover:opacity-90 transition-opacity">
             <div className="relative w-14 h-14">
               <Image
-                src="/images/arvi-logo.png"
+                src="/images/arvi-logo1.png"
                 alt="ARVI EXIM Logo"
                 fill
                 className="object-contain"
